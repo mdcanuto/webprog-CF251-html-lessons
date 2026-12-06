@@ -4,38 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Marcuz Mari D. Canuto | Personal Profile</title>
-  <link rel="stylesheet" href="css/rwd.css?version=1.0">
+  <link rel="stylesheet" href="css/rwd.css?version=2.0">
 </head>
 <body>
 
   <nav class="top-nav">
     <div class="nav-inner">
-      <a href="#top" class="brand-badge">MMC // CF251</a>
+      <a href="#top-visual" class="brand-badge">MMC ✦ CF251</a>
       <ul class="nav-tabs">
+        <li><a href="#top-visual" class="nav-tab">Visual</a></li>
         <li><a href="#about-me" class="nav-tab active">About Me</a></li>
-        <li><a href="#cs-tables" class="nav-tab">CS Tables</a></li>
-        <li><a href="#html-lab" class="nav-tab">HTML Codes</a></li>
         <li><a href="#gallery" class="nav-tab">Gallery</a></li>
       </ul>
     </div>
   </nav>
 
-  <header id="top" class="title-screen">
+  <header id="top-visual" class="title-screen">
+    <div class="top-visual-frame">
+      <img src="images/illit-visual.svg" width="735" height="490" alt="ILLIT midnight drift visual" class="top-visual-img">
+      <div class="visual-overlay">
+        <span class="visual-chip">✦ ILLIT // NOT CUTE ANYMORE</span>
+        <span class="visual-chip subtle">MIDNIGHT DRIFT</span>
+      </div>
+    </div>
+
     <div class="title-terminal-bar">
+      <span class="dot dot-pink"></span>
       <span class="dot dot-purple"></span>
-      <span class="dot dot-violet"></span>
-      <span class="dot dot-light"></span>
+      <span class="dot dot-cyan"></span>
       <span class="terminal-path">~/webprog-CF251/introduction/index.html</span>
     </div>
     <div class="title-content">
-      <p class="hero-kicker">PERSONAL PROFILE WEB PAGE</p>
+      <p class="hero-kicker">✦ PERSONAL PROFILE WEB PAGE ✦</p>
       <h1 class="hero-name">Marcuz Mari D. Canuto</h1>
       <p class="hero-subtitle">Cybersecurity &amp; Forensics Student • Welcome to my website — I hope you enjoy your stay!</p>
       <div class="hero-tags">
         <span class="tag">Cybersecurity &amp; Forensics</span>
-        <span class="tag">HTML5 &amp; CSS3</span>
         <span class="tag">Gaming</span>
-        <span class="tag">Music</span>
+        <span class="tag">Listening to Music</span>
+        <span class="tag tag-illit">ILLIT Vibe ✦</span>
       </div>
     </div>
   </header>
@@ -45,246 +52,193 @@
     <section id="about-me" class="card span-full">
       <div class="section-header">
         <span class="section-code">&lt;section id="about-me"&gt;</span>
-        <h2>About Me</h2>
+        <h2>✦ About Me</h2>
       </div>
-      <div class="about-grid">
-        <div class="about-panel">
-          <h3>Profile Overview</h3>
-          <p class="lead-text">I love playing games. I am currently taking up <strong>Cybersecurity and Forensics</strong> and building responsive websites as part of my Computer Science web programming lessons.</p>
-          <dl class="profile-list">
+      <div class="about-panel">
+        <h3>Profile Overview</h3>
+        <p class="lead-text">I love playing games. I am currently taking up <strong>Cybersecurity and Forensics</strong> and building responsive websites as part of my Computer Science web programming lessons.</p>
+        <dl class="profile-list">
+          <div class="profile-item">
             <dt>Name</dt>
             <dd>Marcuz Mari D. Canuto</dd>
+          </div>
+          <div class="profile-item">
             <dt>Course</dt>
             <dd>Cybersecurity and Forensics</dd>
+          </div>
+          <div class="profile-item">
             <dt>IT Experience</dt>
             <dd>Web Programming (HTML5 &amp; Responsive CSS), Git &amp; GitHub Branching, System &amp; Security Fundamentals</dd>
+          </div>
+          <div class="profile-item">
             <dt>Hobbies &amp; Interests</dt>
             <dd>Playing games and Listening to music</dd>
+          </div>
+          <div class="profile-item profile-item-wide">
             <dt>Goals In Life / Dream</dt>
             <dd>To finish my studies and be successful</dd>
-          </dl>
-        </div>
-
-        <fieldset class="cs-fieldset">
-          <legend>STUDENT_SYSTEM_SPEC</legend>
-          <div class="stat-row">
-            <span>Track</span>
-            <code>Cybersecurity &amp; Forensics</code>
           </div>
-          <div class="stat-row">
-            <span>Primary Goal</span>
-            <code>Finish Studies &amp; Succeed</code>
-          </div>
-          <div class="stat-row">
-            <span>Downtime Mode</span>
-            <code>Gaming + Music</code>
-          </div>
-          <div class="stat-row">
-            <span>Web Stack</span>
-            <code>HTML5 / CSS3 Grid</code>
-          </div>
-          <div class="meter-group">
-            <label for="html-skill">HTML5 Structure</label>
-            <progress id="html-skill" value="85" max="100">85%</progress>
-          </div>
-          <div class="meter-group">
-            <label for="css-skill">CSS3 Aesthetic &amp; RWD</label>
-            <progress id="css-skill" value="82" max="100">82%</progress>
-          </div>
-          <div class="meter-group">
-            <label for="sec-skill">Cybersecurity Foundations</label>
-            <progress id="sec-skill" value="78" max="100">78%</progress>
-          </div>
-        </fieldset>
+        </dl>
       </div>
     </section>
 
-    <section id="cs-tables" class="card span-full">
-      <div class="section-header">
-        <span class="section-code">&lt;table class="cs-table"&gt;</span>
-        <h2>Computer Science &amp; Profile Tables</h2>
-      </div>
-
-      <div class="table-block">
-        <h3>Academic &amp; IT Experience Matrix</h3>
-        <div class="table-wrap">
-          <table class="cs-table">
-            <thead>
-              <tr>
-                <th>Code</th>
-                <th>Module / Domain</th>
-                <th>Core Focus</th>
-                <th>Tools Used</th>
-                <th>Status</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><code>CF251</code></td>
-                <td>Web Programming</td>
-                <td>Semantic HTML5, Responsive CSS Grid, Tables</td>
-                <td>HTML5, CSS3, Git</td>
-                <td><span class="badge badge-active">Active</span></td>
-              </tr>
-              <tr>
-                <td><code>CYB101</code></td>
-                <td>Cybersecurity &amp; Forensics</td>
-                <td>System Hardening, Evidence Preservation, Threat Basics</td>
-                <td>Linux CLI, Forensics Labs</td>
-                <td><span class="badge badge-active">In Progress</span></td>
-              </tr>
-              <tr>
-                <td><code>GIT02</code></td>
-                <td>Version Control Workflow</td>
-                <td>Feature Branches, Commits, Repository Management</td>
-                <td>GitHub, Branching</td>
-                <td><span class="badge badge-done">Applied</span></td>
-              </tr>
-              <tr>
-                <td><code>CS-EXP</code></td>
-                <td>IT Experience</td>
-                <td>Troubleshooting, UI Layout Prototyping, Code Styling</td>
-                <td>VS Code, DevTools</td>
-                <td><span class="badge badge-done">Ongoing</span></td>
-              </tr>
-            </tbody>
-            <tfoot>
-              <tr>
-                <td colspan="5">Degree Specialization: Cybersecurity and Forensics • Goal: Finish Studies &amp; Be Successful</td>
-              </tr>
-            </tfoot>
-          </table>
-        </div>
-      </div>
-
-      <div class="table-block">
-        <h3>Interests, Hobbies &amp; Loadout Table</h3>
-        <div class="table-wrap">
-          <table class="cs-table">
-            <thead>
-              <tr>
-                <th>Category</th>
-                <th>Activity</th>
-                <th>Vibe / Purpose</th>
-                <th>Key Shortcut</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td rowspan="2"><strong>Hobbies &amp; Interests</strong></td>
-                <td>Playing Games</td>
-                <td>Strategy, reaction speed, and unwinding after coding</td>
-                <td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td>
-              </tr>
-              <tr>
-                <td>Listening to Music</td>
-                <td>Deep focus during late-night HTML &amp; CSS builds</td>
-                <td><kbd>Space</kbd></td>
-              </tr>
-              <tr>
-                <td><strong>Education</strong></td>
-                <td>Cybersecurity &amp; Forensics</td>
-                <td>Understanding security architecture and digital defense</td>
-                <td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd></td>
-              </tr>
-              <tr>
-                <td><strong>Life Dream</strong></td>
-                <td>Finish Studies &amp; Succeed</td>
-                <td>Graduate strong and build a career in tech &amp; security</td>
-                <td><kbd>Enter</kbd></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section id="html-lab" class="card span-left">
-      <div class="section-header">
-        <span class="section-code">&lt;pre&gt;&lt;code&gt;</span>
-        <h2>HTML Code Examples</h2>
-      </div>
-      <p class="section-desc">Sample HTML structures powering this Computer Science portfolio page.</p>
-
-      <div class="code-window">
-        <div class="code-header">
-          <span>about-section.html</span>
-          <span>HTML5</span>
-        </div>
-        <pre><code>&lt;section id="about-me" class="card"&gt;
-  &lt;h2&gt;About Me&lt;/h2&gt;
-  &lt;p&gt;I love playing games.&lt;/p&gt;
-  &lt;dl&gt;
-    &lt;dt&gt;Course&lt;/dt&gt;
-    &lt;dd&gt;Cybersecurity and Forensics&lt;/dd&gt;
-    &lt;dt&gt;Goal&lt;/dt&gt;
-    &lt;dd&gt;To finish my studies and be successful&lt;/dd&gt;
-  &lt;/dl&gt;
-&lt;/section&gt;</code></pre>
-      </div>
-
-      <div class="code-window">
-        <div class="code-header">
-          <span>cs-table.html</span>
-          <span>TABLE</span>
-        </div>
-        <pre><code>&lt;table class="cs-table"&gt;
-  &lt;thead&gt;
-    &lt;tr&gt;
-      &lt;th&gt;Code&lt;/th&gt;
-      &lt;th&gt;Subject&lt;/th&gt;
-    &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td&gt;CF251&lt;/td&gt;
-      &lt;td&gt;Web Programming&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;</code></pre>
-      </div>
-
-      <details class="cs-details">
-        <summary>Inspect HTML Tag Reference</summary>
-        <ul class="tag-ref-list">
-          <li><code>&lt;nav&gt;</code> defines the sticky top bar with the About Me tab.</li>
-          <li><code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, and <code>&lt;tfoot&gt;</code> organize structured CS data.</li>
-          <li><code>&lt;pre&gt;&lt;code&gt;</code> preserves whitespace for displaying raw HTML code snippets.</li>
-          <li><code>&lt;a class="yt-floating-player"&gt;</code> anchors the bottom-right YouTube song link.</li>
-        </ul>
-      </details>
-    </section>
-
-    <section id="gallery" class="card span-right">
+    <section id="gallery" class="card span-full">
       <div class="section-header">
         <span class="section-code">&lt;figure&gt;</span>
-        <h2>Picture Gallery</h2>
+        <h2>✦ Picture Gallery</h2>
       </div>
       <p class="section-desc">Featured visual from my personal profile collection.</p>
       <figure class="gallery-frame">
         <img src="https://i.pinimg.com/1200x/aa/3d/78/aa3d780ded4ec8a088ab8d62506d17c9.jpg" width="500" height="397" alt="Personal gallery artwork">
-        <figcaption>Featured Gallery Visual • Marcuz Mari D. Canuto</figcaption>
+        <figcaption>Featured Gallery Visual ✦ Marcuz Mari D. Canuto</figcaption>
       </figure>
     </section>
 
   </main>
 
   <footer class="site-footer">
-    <p>Marcuz Mari D. Canuto • WebProg CF251 • Built with HTML5 &amp; Responsive CSS3</p>
+    <p>Marcuz Mari D. Canuto ✦ WebProg CF251 ✦ Midnight Dreamcore Edition</p>
   </footer>
 
-  <a href="https://www.youtube.com/watch?v=4xDzrJKXOOY" target="_blank" rel="noopener noreferrer" class="yt-floating-player" aria-label="Listen to synthwave music on YouTube">
-    <span class="eq-bars" aria-hidden="true">
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-    </span>
-    <span class="yt-meta">
-      <span class="yt-label">VIBE TRACK • YOUTUBE</span>
-      <span class="yt-title">Synthwave Radio ↗</span>
-    </span>
-  </a>
+  <aside class="vinyl-player-dock" aria-label="YouTube vinyl music player">
+    <button type="button" id="vinyl-toggle" class="vinyl-disc-btn" aria-label="Play or pause music">
+      <span class="vinyl-disc" id="vinyl-disc">
+        <span class="vinyl-sheen"></span>
+        <span class="vinyl-label">
+          <span class="vinyl-label-text">ILLIT</span>
+        </span>
+        <span class="vinyl-hole"></span>
+      </span>
+      <span class="tonearm" id="tonearm" aria-hidden="true"></span>
+    </button>
+
+    <div class="vinyl-info">
+      <div class="vinyl-badge-row">
+        <span class="eq-bars" id="eq-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        <span class="vinyl-kicker">NOW SPINNING • YOUTUBE</span>
+      </div>
+      <div class="vinyl-title">ILLIT — NOT CUTE ANYMORE</div>
+      <div class="vinyl-status" id="vinyl-status">Click vinyl to play</div>
+      <div class="vinyl-actions">
+        <button type="button" id="play-btn" class="vinyl-ctrl-btn">▶ Play</button>
+        <a href="https://www.youtube.com/watch?v=x_RYZsOfpKY" target="_blank" rel="noopener noreferrer" class="vinyl-yt-link">YouTube ↗</a>
+      </div>
+    </div>
+
+    <div class="yt-hidden-embed">
+      <div id="yt-player"></div>
+    </div>
+  </aside>
+
+  <script>
+    let ytPlayer = null;
+    let isPlaying = false;
+    let userPaused = false;
+    let playerReady = false;
+
+    const vinylDisc = document.getElementById("vinyl-disc");
+    const tonearm = document.getElementById("tonearm");
+    const eqBars = document.getElementById("eq-bars");
+    const playBtn = document.getElementById("play-btn");
+    const vinylToggle = document.getElementById("vinyl-toggle");
+    const vinylStatus = document.getElementById("vinyl-status");
+
+    function updateVisualState(playing, customText) {
+      isPlaying = playing;
+      if (playing) {
+        vinylDisc.classList.add("spinning");
+        tonearm.classList.add("engaged");
+        eqBars.classList.add("active");
+        playBtn.textContent = "❚❚ Pause";
+        vinylStatus.textContent = customText || "Playing on page ♫";
+      } else {
+        vinylDisc.classList.remove("spinning");
+        tonearm.classList.remove("engaged");
+        eqBars.classList.remove("active");
+        playBtn.textContent = "▶ Play";
+        vinylStatus.textContent = customText || "Click vinyl to play";
+      }
+    }
+
+    function togglePlayback() {
+      if (!ytPlayer || !playerReady) {
+        return;
+      }
+      if (isPlaying) {
+        userPaused = true;
+        ytPlayer.pauseVideo();
+      } else {
+        userPaused = false;
+        ytPlayer.unMute();
+        ytPlayer.setVolume(65);
+        ytPlayer.playVideo();
+      }
+    }
+
+    vinylToggle.addEventListener("click", togglePlayback);
+    playBtn.addEventListener("click", togglePlayback);
+
+    function unlockAudioOnFirstGesture() {
+      if (!ytPlayer || !playerReady || isPlaying || userPaused) {
+        return;
+      }
+      ytPlayer.unMute();
+      ytPlayer.setVolume(65);
+      ytPlayer.playVideo();
+    }
+
+    document.addEventListener("click", unlockAudioOnFirstGesture, { once: true });
+    document.addEventListener("keydown", unlockAudioOnFirstGesture, { once: true });
+
+    window.onYouTubeIframeAPIReady = function () {
+      const vars = {
+        autoplay: 1,
+        loop: 1,
+        playlist: "x_RYZsOfpKY",
+        controls: 0,
+        disablekb: 1,
+        fs: 0,
+        playsinline: 1
+      };
+      if (window.location.protocol.indexOf("http") === 0) {
+        vars.origin = window.location.origin;
+      }
+      ytPlayer = new YT.Player("yt-player", {
+        height: "1",
+        width: "1",
+        videoId: "x_RYZsOfpKY",
+        playerVars: vars,
+        events: {
+          onReady: function (event) {
+            playerReady = true;
+            event.target.setVolume(65);
+            event.target.playVideo();
+          },
+          onStateChange: function (event) {
+            if (event.data === YT.PlayerState.PLAYING) {
+              updateVisualState(true, "Playing on page ♫");
+            } else if (event.data === YT.PlayerState.PAUSED) {
+              updateVisualState(false, "Paused");
+            } else if (event.data === YT.PlayerState.ENDED) {
+              event.target.playVideo();
+            }
+          },
+          onError: function () {
+            updateVisualState(false, "Open via YouTube ↗");
+          }
+        }
+      });
+    };
+
+    const ytTag = document.createElement("script");
+    ytTag.src = "https://www.youtube.com/iframe_api";
+    document.head.appendChild(ytTag);
+  </script>
 
 </body>
 </html>
