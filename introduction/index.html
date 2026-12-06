@@ -1,68 +1,290 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<link rel="stylesheet" href="css/rwd.css?version=0.2">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Page Title</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcuz Mari D. Canuto | Personal Profile</title>
+  <link rel="stylesheet" href="css/rwd.css?version=1.0">
 </head>
 <body>
 
-<div class="grid-container">
+  <nav class="top-nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand-badge">MMC // CF251</a>
+      <ul class="nav-tabs">
+        <li><a href="#about-me" class="nav-tab active">About Me</a></li>
+        <li><a href="#cs-tables" class="nav-tab">CS Tables</a></li>
+        <li><a href="#html-lab" class="nav-tab">HTML Codes</a></li>
+        <li><a href="#gallery" class="nav-tab">Gallery</a></li>
+      </ul>
+    </div>
+  </nav>
 
-<div class="header"><h1>Chania</h1></div>
+  <header id="top" class="title-screen">
+    <div class="title-terminal-bar">
+      <span class="dot dot-purple"></span>
+      <span class="dot dot-violet"></span>
+      <span class="dot dot-light"></span>
+      <span class="terminal-path">~/webprog-CF251/introduction/index.html</span>
+    </div>
+    <div class="title-content">
+      <p class="hero-kicker">PERSONAL PROFILE WEB PAGE</p>
+      <h1 class="hero-name">Marcuz Mari D. Canuto</h1>
+      <p class="hero-subtitle">Cybersecurity &amp; Forensics Student • Welcome to my website — I hope you enjoy your stay!</p>
+      <div class="hero-tags">
+        <span class="tag">Cybersecurity &amp; Forensics</span>
+        <span class="tag">HTML5 &amp; CSS3</span>
+        <span class="tag">Gaming</span>
+        <span class="tag">Music</span>
+      </div>
+    </div>
+  </header>
 
-<div class="menu">
-  <ul>
-    <li>The Flight</li>
-    <li>The City</li>
-    <li>The Island</li>
-    <li>The Food</li>
-  </ul>
-</div>
+  <main class="page-grid">
 
-<div class="content">
-  <h1>The City</h1>
-  <p>Chania is the capital of the Chania region on the island of Crete.</p>
-  <p>The city can be divided in two parts, the old town and the modern city. The old town is situated next to the old harbour and is the matrix around which the whole urban area was developed.</p>
-  <p>Chania lies along the north west coast of the island Crete.</p>
-</div>  
+    <section id="about-me" class="card span-full">
+      <div class="section-header">
+        <span class="section-code">&lt;section id="about-me"&gt;</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-panel">
+          <h3>Profile Overview</h3>
+          <p class="lead-text">I love playing games. I am currently taking up <strong>Cybersecurity and Forensics</strong> and building responsive websites as part of my Computer Science web programming lessons.</p>
+          <dl class="profile-list">
+            <dt>Name</dt>
+            <dd>Marcuz Mari D. Canuto</dd>
+            <dt>Course</dt>
+            <dd>Cybersecurity and Forensics</dd>
+            <dt>IT Experience</dt>
+            <dd>Web Programming (HTML5 &amp; Responsive CSS), Git &amp; GitHub Branching, System &amp; Security Fundamentals</dd>
+            <dt>Hobbies &amp; Interests</dt>
+            <dd>Playing games and Listening to music</dd>
+            <dt>Goals In Life / Dream</dt>
+            <dd>To finish my studies and be successful</dd>
+          </dl>
+        </div>
 
-<div class="facts">
-  <h2>Facts:</h2>
-  <ul>
-    <li>Chania is a city on the island of Crete</li>
-    <li>Crete is a Greek island in the Mediterranean Sea</li>
-  </ul>
-</div>
+        <fieldset class="cs-fieldset">
+          <legend>STUDENT_SYSTEM_SPEC</legend>
+          <div class="stat-row">
+            <span>Track</span>
+            <code>Cybersecurity &amp; Forensics</code>
+          </div>
+          <div class="stat-row">
+            <span>Primary Goal</span>
+            <code>Finish Studies &amp; Succeed</code>
+          </div>
+          <div class="stat-row">
+            <span>Downtime Mode</span>
+            <code>Gaming + Music</code>
+          </div>
+          <div class="stat-row">
+            <span>Web Stack</span>
+            <code>HTML5 / CSS3 Grid</code>
+          </div>
+          <div class="meter-group">
+            <label for="html-skill">HTML5 Structure</label>
+            <progress id="html-skill" value="85" max="100">85%</progress>
+          </div>
+          <div class="meter-group">
+            <label for="css-skill">CSS3 Aesthetic &amp; RWD</label>
+            <progress id="css-skill" value="82" max="100">82%</progress>
+          </div>
+          <div class="meter-group">
+            <label for="sec-skill">Cybersecurity Foundations</label>
+            <progress id="sec-skill" value="78" max="100">78%</progress>
+          </div>
+        </fieldset>
+      </div>
+    </section>
 
-<div class="footer"><p>Resize the browser window to see the responsive effect.</p></div>
-  
-</div>
+    <section id="cs-tables" class="card span-full">
+      <div class="section-header">
+        <span class="section-code">&lt;table class="cs-table"&gt;</span>
+        <h2>Computer Science &amp; Profile Tables</h2>
+      </div>
 
+      <div class="table-block">
+        <h3>Academic &amp; IT Experience Matrix</h3>
+        <div class="table-wrap">
+          <table class="cs-table">
+            <thead>
+              <tr>
+                <th>Code</th>
+                <th>Module / Domain</th>
+                <th>Core Focus</th>
+                <th>Tools Used</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>CF251</code></td>
+                <td>Web Programming</td>
+                <td>Semantic HTML5, Responsive CSS Grid, Tables</td>
+                <td>HTML5, CSS3, Git</td>
+                <td><span class="badge badge-active">Active</span></td>
+              </tr>
+              <tr>
+                <td><code>CYB101</code></td>
+                <td>Cybersecurity &amp; Forensics</td>
+                <td>System Hardening, Evidence Preservation, Threat Basics</td>
+                <td>Linux CLI, Forensics Labs</td>
+                <td><span class="badge badge-active">In Progress</span></td>
+              </tr>
+              <tr>
+                <td><code>GIT02</code></td>
+                <td>Version Control Workflow</td>
+                <td>Feature Branches, Commits, Repository Management</td>
+                <td>GitHub, Branching</td>
+                <td><span class="badge badge-done">Applied</span></td>
+              </tr>
+              <tr>
+                <td><code>CS-EXP</code></td>
+                <td>IT Experience</td>
+                <td>Troubleshooting, UI Layout Prototyping, Code Styling</td>
+                <td>VS Code, DevTools</td>
+                <td><span class="badge badge-done">Ongoing</span></td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="5">Degree Specialization: Cybersecurity and Forensics • Goal: Finish Studies &amp; Be Successful</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
 
+      <div class="table-block">
+        <h3>Interests, Hobbies &amp; Loadout Table</h3>
+        <div class="table-wrap">
+          <table class="cs-table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Activity</th>
+                <th>Vibe / Purpose</th>
+                <th>Key Shortcut</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="2"><strong>Hobbies &amp; Interests</strong></td>
+                <td>Playing Games</td>
+                <td>Strategy, reaction speed, and unwinding after coding</td>
+                <td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td>
+              </tr>
+              <tr>
+                <td>Listening to Music</td>
+                <td>Deep focus during late-night HTML &amp; CSS builds</td>
+                <td><kbd>Space</kbd></td>
+              </tr>
+              <tr>
+                <td><strong>Education</strong></td>
+                <td>Cybersecurity &amp; Forensics</td>
+                <td>Understanding security architecture and digital defense</td>
+                <td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd></td>
+              </tr>
+              <tr>
+                <td><strong>Life Dream</strong></td>
+                <td>Finish Studies &amp; Succeed</td>
+                <td>Graduate strong and build a career in tech &amp; security</td>
+                <td><kbd>Enter</kbd></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
 
-<h1>Personal Profile Web page </h1>
-<br>
+    <section id="html-lab" class="card span-left">
+      <div class="section-header">
+        <span class="section-code">&lt;pre&gt;&lt;code&gt;</span>
+        <h2>HTML Code Examples</h2>
+      </div>
+      <p class="section-desc">Sample HTML structures powering this Computer Science portfolio page.</p>
 
-<br>About Me
-  <br>I love playing games.
-<br> ( Do not include birthdate / age / contact information)
-<br>Education / Achievements
-<br>Course
-  <br>Cybersecurity and Forensics
-<br>IT Experience
-<br>Hobbies & Interests
-  <br>Playing games and Listening to music
-<br>Goals In Life / Dream
-  <br>To finish my studies and be successfull
-<br>Picture Gallery
-<p>
-<img src="https://i.pinimg.com/1200x/aa/3d/78/aa3d780ded4ec8a088ab8d62506d17c9.jpg" width="500" height="397"> 
-</p>
+      <div class="code-window">
+        <div class="code-header">
+          <span>about-section.html</span>
+          <span>HTML5</span>
+        </div>
+        <pre><code>&lt;section id="about-me" class="card"&gt;
+  &lt;h2&gt;About Me&lt;/h2&gt;
+  &lt;p&gt;I love playing games.&lt;/p&gt;
+  &lt;dl&gt;
+    &lt;dt&gt;Course&lt;/dt&gt;
+    &lt;dd&gt;Cybersecurity and Forensics&lt;/dd&gt;
+    &lt;dt&gt;Goal&lt;/dt&gt;
+    &lt;dd&gt;To finish my studies and be successful&lt;/dd&gt;
+  &lt;/dl&gt;
+&lt;/section&gt;</code></pre>
+      </div>
 
-<h2>Welcome to my website</h2>
-<br>I hope you enjoy your stay!
+      <div class="code-window">
+        <div class="code-header">
+          <span>cs-table.html</span>
+          <span>TABLE</span>
+        </div>
+        <pre><code>&lt;table class="cs-table"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Code&lt;/th&gt;
+      &lt;th&gt;Subject&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CF251&lt;/td&gt;
+      &lt;td&gt;Web Programming&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+      </div>
 
-  
+      <details class="cs-details">
+        <summary>Inspect HTML Tag Reference</summary>
+        <ul class="tag-ref-list">
+          <li><code>&lt;nav&gt;</code> defines the sticky top bar with the About Me tab.</li>
+          <li><code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, and <code>&lt;tfoot&gt;</code> organize structured CS data.</li>
+          <li><code>&lt;pre&gt;&lt;code&gt;</code> preserves whitespace for displaying raw HTML code snippets.</li>
+          <li><code>&lt;a class="yt-floating-player"&gt;</code> anchors the bottom-right YouTube song link.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="gallery" class="card span-right">
+      <div class="section-header">
+        <span class="section-code">&lt;figure&gt;</span>
+        <h2>Picture Gallery</h2>
+      </div>
+      <p class="section-desc">Featured visual from my personal profile collection.</p>
+      <figure class="gallery-frame">
+        <img src="https://i.pinimg.com/1200x/aa/3d/78/aa3d780ded4ec8a088ab8d62506d17c9.jpg" width="500" height="397" alt="Personal gallery artwork">
+        <figcaption>Featured Gallery Visual • Marcuz Mari D. Canuto</figcaption>
+      </figure>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Marcuz Mari D. Canuto • WebProg CF251 • Built with HTML5 &amp; Responsive CSS3</p>
+  </footer>
+
+  <a href="https://www.youtube.com/watch?v=4xDzrJKXOOY" target="_blank" rel="noopener noreferrer" class="yt-floating-player" aria-label="Listen to synthwave music on YouTube">
+    <span class="eq-bars" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+    <span class="yt-meta">
+      <span class="yt-label">VIBE TRACK • YOUTUBE</span>
+      <span class="yt-title">Synthwave Radio ↗</span>
+    </span>
+  </a>
+
 </body>
 </html>
