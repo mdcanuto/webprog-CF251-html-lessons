@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/rwd.css?version=3.0">
+  <link rel="stylesheet" href="css/rwd.css?version=4.0">
 </head>
 <body>
 
@@ -20,13 +20,15 @@
   </div>
 
   <!-- Top Navigation -->
-  <nav class="top-nav">
+  <nav class="top-nav" aria-label="Main navigation">
     <div class="nav-inner">
       <a href="#home" class="brand-badge">Marcuz Mari</a>
       <ul class="nav-tabs">
         <li><a href="#home" class="nav-tab active">Home</a></li>
         <li><a href="#about-me" class="nav-tab">About Me</a></li>
         <li><a href="#travels" class="nav-tab">Memories from Travels</a></li>
+        <li><a href="#guestbook" class="nav-tab">Guestbook</a></li>
+        <li><a href="resources.html" class="nav-tab nav-tab-page">Resources</a></li>
       </ul>
     </div>
   </nav>
@@ -47,6 +49,7 @@
         <div class="hero-cta-row">
           <a href="#about-me" class="cta-btn cta-primary">About Me</a>
           <a href="#travels" class="cta-btn cta-secondary">Memories from Travels</a>
+          <a href="#guestbook" class="cta-btn cta-secondary">Sign Guestbook</a>
         </div>
       </div>
 
@@ -84,7 +87,7 @@
           </div>
           <div class="profile-item">
             <dt>IT Experience</dt>
-            <dd>Web Programming (HTML5 &amp; Responsive CSS), Git &amp; GitHub Branching, System &amp; Security Fundamentals</dd>
+            <dd>Web Programming (HTML5 &amp; Responsive CSS), Vue.js Components, Git &amp; GitHub Branching, System &amp; Security Fundamentals</dd>
           </div>
           <div class="profile-item">
             <dt>Hobbies &amp; Interests</dt>
@@ -98,66 +101,41 @@
       </div>
     </section>
 
-    <!-- Memories from Travels Gallery Section -->
+    <!-- Memories from Travels Gallery Section (Vue.js v-for Component) -->
     <section id="travels" class="content-card gallery-card reveal-on-scroll">
       <div class="section-header">
         <div>
-          <span class="section-eyebrow">Photo Collection</span>
+          <span class="section-eyebrow">Photo Collection • Vue.js Gallery</span>
           <h2>Memories from Travels</h2>
         </div>
         <p class="section-lead-meta">4 Captured Moments • Click any photo to expand</p>
       </div>
 
-      <p class="section-desc">A curated collection of favorite moments, skylines, waterfront views, and misty highland hills from my travels.</p>
+      <p class="section-desc">A curated collection of favorite moments, skylines, waterfront views, and misty highland hills from my travels — rendered dynamically using a Vue.js component.</p>
 
-      <div class="travel-gallery" id="travel-gallery">
-        <figure class="travel-item" data-index="0">
-          <button type="button" class="travel-thumb-btn" aria-label="View Katara Towers at Night full size">
-            <div class="travel-img-wrap">
-              <img src="images/travel-01.svg" width="480" height="640" alt="Katara Towers illuminated at night reflecting over the marina" loading="lazy" style="object-position: center 62%;">
-            </div>
-            <figcaption class="travel-caption">
-              <span class="caption-title">Katara Towers at Night</span>
-              <span class="caption-sub">Marina Reflections</span>
-            </figcaption>
-          </button>
-        </figure>
+      <div id="travel-gallery-app">
+        <noscript>
+          <p class="section-desc">Enable JavaScript to view the interactive Vue.js travel photo gallery.</p>
+        </noscript>
+      </div>
+    </section>
 
-        <figure class="travel-item" data-index="1">
-          <button type="button" class="travel-thumb-btn" aria-label="View Place Vendôme Canal full size">
-            <div class="travel-img-wrap">
-              <img src="images/travel-02.svg" width="480" height="640" alt="Classical waterfront promenade and blue canal under clear skies" loading="lazy" style="object-position: center 65%;">
-            </div>
-            <figcaption class="travel-caption">
-              <span class="caption-title">Place Vendôme Canal</span>
-              <span class="caption-sub">Golden Hour Promenade</span>
-            </figcaption>
-          </button>
-        </figure>
+    <!-- Visitor Guestbook & Survey Section (Vue.js Form Component) -->
+    <section id="guestbook" class="content-card guestbook-card reveal-on-scroll">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Interactive Form • Vue.js Guestbook</span>
+          <h2>Guestbook &amp; Quick Survey</h2>
+        </div>
+        <p class="section-lead-meta">Leave a note &amp; rate your visit</p>
+      </div>
 
-        <figure class="travel-item" data-index="2">
-          <button type="button" class="travel-thumb-btn" aria-label="View City Skyline at Dusk full size">
-            <div class="travel-img-wrap">
-              <img src="images/travel-03.svg" width="720" height="540" alt="Glowing city skyline reflected across calm twilight waters" loading="lazy">
-            </div>
-            <figcaption class="travel-caption">
-              <span class="caption-title">City Skyline at Dusk</span>
-              <span class="caption-sub">Twilight Bay View</span>
-            </figcaption>
-          </button>
-        </figure>
+      <p class="section-desc">Thanks for visiting my page! Drop a message, pick your favorite section, and share a rating — entries update live below with Vue.js.</p>
 
-        <figure class="travel-item" data-index="3">
-          <button type="button" class="travel-thumb-btn" aria-label="View Misty Highland Hills full size">
-            <div class="travel-img-wrap">
-              <img src="images/travel-11.svg" width="487" height="367" alt="Fog drifting softly over rolling green highland hills and wooden fences" loading="lazy">
-            </div>
-            <figcaption class="travel-caption">
-              <span class="caption-title">Little Great Wall Trail</span>
-              <span class="caption-sub">Misty Hills</span>
-            </figcaption>
-          </button>
-        </figure>
+      <div id="guestbook-app">
+        <noscript>
+          <p class="section-desc">Enable JavaScript to use the Vue.js guestbook and survey form.</p>
+        </noscript>
       </div>
     </section>
 
@@ -165,21 +143,12 @@
 
   <footer class="site-footer">
     <p>Marcuz Mari D. Canuto • Personal Web Page • WebProg CF251</p>
+    <p class="footer-links">
+      <a href="#home" class="footer-link">Back to Top</a>
+      <span aria-hidden="true">•</span>
+      <a href="resources.html" class="footer-link">Resources &amp; Credits</a>
+    </p>
   </footer>
-
-  <!-- Lightbox Modal for Travel Photos -->
-  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
-    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo viewer">✕</button>
-    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">‹</button>
-    <div class="lightbox-stage">
-      <img src="" alt="" id="lightbox-img" class="lightbox-img">
-      <div class="lightbox-meta">
-        <span id="lightbox-caption" class="lightbox-caption"></span>
-        <span id="lightbox-counter" class="lightbox-counter"></span>
-      </div>
-    </div>
-    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">›</button>
-  </div>
 
   <!-- Floating Vinyl Music Player -->
   <aside class="vinyl-player-dock" aria-label="YouTube vinyl music player">
@@ -219,10 +188,12 @@
     </div>
   </aside>
 
+  <!-- Vue.js 3 & Custom Components -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <script src="js/vue-components.js?version=1.0"></script>
+
+  <!-- Vinyl Player, Background MV, Active Nav & Scroll Reveal -->
   <script>
-    // =========================================================
-    // 1. Vinyl Playlist & YouTube Background + Audio Players
-    // =========================================================
     const BG_VIDEO_ID = "x_RYZsOfpKY";
     const PLAYLIST = [
       {
@@ -385,7 +356,6 @@
         ? { origin: window.location.origin }
         : {};
 
-      // Blurred, muted, looping background MV player
       bgPlayer = new YT.Player("bg-yt-player", {
         height: "1080",
         width: "1920",
@@ -419,7 +389,6 @@
         }
       });
 
-      // Vinyl music player
       ytPlayer = new YT.Player("yt-player", {
         height: "1",
         width: "1",
@@ -466,71 +435,9 @@
     ytTag.src = "https://www.youtube.com/iframe_api";
     document.head.appendChild(ytTag);
 
-    // =========================================================
-    // 2. Travel Gallery Lightbox
-    // =========================================================
-    const travelItems = Array.from(document.querySelectorAll(".travel-item"));
-    const lightbox = document.getElementById("lightbox");
-    const lightboxImg = document.getElementById("lightbox-img");
-    const lightboxCaption = document.getElementById("lightbox-caption");
-    const lightboxCounter = document.getElementById("lightbox-counter");
-    const lightboxClose = document.getElementById("lightbox-close");
-    const lightboxPrev = document.getElementById("lightbox-prev");
-    const lightboxNext = document.getElementById("lightbox-next");
-    let currentPhotoIndex = 0;
-
-    function openLightbox(index) {
-      currentPhotoIndex = (index + travelItems.length) % travelItems.length;
-      const item = travelItems[currentPhotoIndex];
-      const img = item.querySelector("img");
-      const title = item.querySelector(".caption-title").textContent;
-      const sub = item.querySelector(".caption-sub").textContent;
-
-      lightboxImg.src = img.src;
-      lightboxImg.alt = img.alt;
-      lightboxCaption.textContent = title + " — " + sub;
-      lightboxCounter.textContent = (currentPhotoIndex + 1) + " / " + travelItems.length;
-      lightbox.classList.add("open");
-      lightbox.setAttribute("aria-hidden", "false");
-      document.body.style.overflow = "hidden";
-    }
-
-    function closeLightbox() {
-      lightbox.classList.remove("open");
-      lightbox.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
-    }
-
-    travelItems.forEach(function (item, idx) {
-      item.querySelector(".travel-thumb-btn").addEventListener("click", function () {
-        openLightbox(idx);
-      });
-    });
-
-    lightboxClose.addEventListener("click", closeLightbox);
-    lightboxPrev.addEventListener("click", function () {
-      openLightbox(currentPhotoIndex - 1);
-    });
-    lightboxNext.addEventListener("click", function () {
-      openLightbox(currentPhotoIndex + 1);
-    });
-    lightbox.addEventListener("click", function (e) {
-      if (e.target === lightbox) {
-        closeLightbox();
-      }
-    });
-    document.addEventListener("keydown", function (e) {
-      if (!lightbox.classList.contains("open")) return;
-      if (e.key === "Escape") closeLightbox();
-      if (e.key === "ArrowLeft") openLightbox(currentPhotoIndex - 1);
-      if (e.key === "ArrowRight") openLightbox(currentPhotoIndex + 1);
-    });
-
-    // =========================================================
-    // 3. Active Nav Highlighting & Scroll Reveal
-    // =========================================================
-    const navLinks = document.querySelectorAll(".nav-tab");
-    const observedSections = document.querySelectorAll("#home, #about-me, #travels");
+    // Active Nav Highlighting & Scroll Reveal
+    const navLinks = document.querySelectorAll('.nav-tab[href^="#"]');
+    const observedSections = document.querySelectorAll("#home, #about-me, #travels, #guestbook");
 
     if ("IntersectionObserver" in window) {
       const sectionObserver = new IntersectionObserver(function (entries) {
@@ -542,7 +449,7 @@
             });
           }
         });
-      }, { rootMargin: "-35% 0px -50% 0px" });
+      }, { rootMargin: "-30% 0px -55% 0px" });
 
       observedSections.forEach(function (sec) {
         sectionObserver.observe(sec);

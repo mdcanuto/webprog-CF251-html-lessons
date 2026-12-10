@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources &amp; Credits | Marcuz Mari D. Canuto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/rwd.css?version=4.0">
+</head>
+<body class="resources-body">
+
+  <!-- Blurred, Muted, Looping YouTube Background (consistent with index.html) -->
+  <div class="bg-video-stage" aria-hidden="true">
+    <div class="bg-video-scaler">
+      <div id="bg-yt-player"></div>
+    </div>
+    <div class="bg-scrim"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <nav class="top-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="brand-badge">Marcuz Mari</a>
+      <ul class="nav-tabs">
+        <li><a href="index.html#home" class="nav-tab">Home</a></li>
+        <li><a href="index.html#about-me" class="nav-tab">About Me</a></li>
+        <li><a href="index.html#travels" class="nav-tab">Memories from Travels</a></li>
+        <li><a href="index.html#guestbook" class="nav-tab">Guestbook</a></li>
+        <li><a href="resources.html" class="nav-tab active">Resources</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Resources Header -->
+  <header class="hero-section resources-hero">
+    <div class="hero-card hero-card-single">
+      <div class="hero-text">
+        <span class="hero-eyebrow">Documentation &amp; Attribution</span>
+        <h1 class="hero-name">Website Resources</h1>
+        <p class="hero-subtitle">A complete list of frameworks, references, typography, APIs, music links, personal photography, validation tools, and AI assistance used to build my personal profile website.</p>
+        <div class="hero-cta-row">
+          <a href="index.html" class="cta-btn cta-primary">← Back to Personal Profile</a>
+          <a href="#ai-assistance" class="cta-btn cta-secondary">AI Code Assistance</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-content">
+
+    <!-- Technical & Design Resources Table -->
+    <section id="web-resources" class="content-card">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">References &amp; Libraries</span>
+          <h2>Frameworks, APIs &amp; Tools Used</h2>
+        </div>
+        <p class="section-lead-meta">HTML5 • CSS3 • Vue.js 3 • YouTube API</p>
+      </div>
+
+      <p class="section-desc">All external libraries, tutorials, typography, and testing tools referenced during development are credited below.</p>
+
+      <div class="table-scroll">
+        <table class="resources-table">
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Resource</th>
+              <th scope="col">How It Was Used</th>
+              <th scope="col">Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Vue.js Framework</td>
+              <td>Vue 3 Global Build (unpkg CDN)</td>
+              <td>Powers the reactive Memories from Travels picture gallery and Guestbook &amp; Quick Survey components.</td>
+              <td><a href="https://vuejs.org/" target="_blank" rel="noopener noreferrer" class="doc-link">vuejs.org ↗</a></td>
+            </tr>
+            <tr>
+              <td>Vue.js Gallery Sample</td>
+              <td>W3Schools Vue <code>v-for</code> Image Gallery</td>
+              <td>Reference pattern for rendering travel photos from an array of objects with <code>v-for</code> and <code>:src</code>.</td>
+              <td><a href="https://www.w3schools.com/vue/tryit.php?filename=tryvue_v-for_foodImgs2" target="_blank" rel="noopener noreferrer" class="doc-link">W3Schools Gallery Sample ↗</a></td>
+            </tr>
+            <tr>
+              <td>Vue.js Form Sample</td>
+              <td>W3Schools Vue Forms (Shopping List)</td>
+              <td>Adapted into the interactive Guestbook &amp; Survey form using <code>v-model</code>, <code>v-on:submit.prevent</code>, and live entry updates.</td>
+              <td><a href="https://www.w3schools.com/vue/tryit.php?filename=tryvue_forms_shoppingList3" target="_blank" rel="noopener noreferrer" class="doc-link">W3Schools Form Sample ↗</a></td>
+            </tr>
+            <tr>
+              <td>HTML5 &amp; CSS3</td>
+              <td>W3Schools &amp; MDN Web Docs</td>
+              <td>Reference for Flexbox, CSS Grid, semantic HTML5 sections, responsive media queries, and DOM event handling.</td>
+              <td><a href="https://developer.mozilla.org/en-US/docs/Web" target="_blank" rel="noopener noreferrer" class="doc-link">MDN Web Docs ↗</a></td>
+            </tr>
+            <tr>
+              <td>Typography</td>
+              <td>Google Fonts — Outfit &amp; Plus Jakarta Sans</td>
+              <td>Display headings and clean body typography loaded consistently across both pages.</td>
+              <td><a href="https://fonts.google.com/" target="_blank" rel="noopener noreferrer" class="doc-link">fonts.google.com ↗</a></td>
+            </tr>
+            <tr>
+              <td>Media Player API</td>
+              <td>YouTube IFrame Player API</td>
+              <td>Controls the muted, blurred, looping background video and the interactive 5-track vinyl music player (Play/Pause/Next/Back).</td>
+              <td><a href="https://developers.google.com/youtube/iframe_api_reference" target="_blank" rel="noopener noreferrer" class="doc-link">YouTube API Docs ↗</a></td>
+            </tr>
+            <tr>
+              <td>Validation &amp; Testing</td>
+              <td>W3C HTML Validator, W3C CSS Validator &amp; Responsive Test Tool</td>
+              <td>Used to check valid HTML5 markup, valid CSS3 rules, and responsiveness across mobile, tablet, and desktop viewports.</td>
+              <td>
+                <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer" class="doc-link">HTML Validator ↗</a>
+                <span aria-hidden="true"> • </span>
+                <a href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer" class="doc-link">CSS Validator ↗</a>
+                <span aria-hidden="true"> • </span>
+                <a href="https://responsivetesttool.com/" target="_blank" rel="noopener noreferrer" class="doc-link">Responsive Test ↗</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Media & Music Credits -->
+    <section id="media-credits" class="content-card">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Audio, Video &amp; Photography</span>
+          <h2>Music Playlist &amp; Visual Credits</h2>
+        </div>
+        <p class="section-lead-meta">Official YouTube Embeds &amp; Personal Photos</p>
+      </div>
+
+      <div class="table-scroll">
+        <table class="resources-table">
+          <thead>
+            <tr>
+              <th scope="col">Role</th>
+              <th scope="col">Title &amp; Artist / Author</th>
+              <th scope="col">Source Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Background Video (Muted &amp; Blurred)</td>
+              <td>ILLIT — NOT CUTE ANYMORE (Official MV)</td>
+              <td><a href="https://www.youtube.com/watch?v=x_RYZsOfpKY" target="_blank" rel="noopener noreferrer" class="doc-link">YouTube ↗</a></td>
+            </tr>
+            <tr>
+              <td>Vinyl Track 1</td>
+              <td>bamsopoong — ILLIT</td>
+              <td><a href="https://www.youtube.com/watch?v=imnphAoMVL0" target="_blank" rel="noopener noreferrer" class="doc-link">YouTube ↗</a></td>
+            </tr>
+            <tr>
+              <td>Vinyl Track 2</td>
+              <td>you — wave to earth</td>
+              <td><a href="https://www.youtube.com/watch?v=WySinJBB8OY" target="_blank" rel="noopener noreferrer" class="doc-link">YouTube ↗</a></td>
+            </tr>
+            <tr>
+              <td>Vinyl Track 3</td>
+              <td>Tsunami — NIKI</td>
+              <td><a href="https://www.youtube.com/watch?v=hNprpOmnzvk" target="_blank" rel="noopener noreferrer" class="doc-link">YouTube ↗</a></td>
+            </tr>
+            <tr>
+              <td>Vinyl Track 4</td>
+              <td>Moon — Daniel Caesar (feat. Bon Iver)</td>
+              <td><a href="https://www.youtube.com/watch?v=Cz4arkvTXfE" target="_blank" rel="noopener noreferrer" class="doc-link">YouTube ↗</a></td>
+            </tr>
+            <tr>
+              <td>Vinyl Track 5</td>
+              <td>Super In Love — ILLIT</td>
+              <td><a href="https://www.youtube.com/watch?v=AQUrMavKqVg" target="_blank" rel="noopener noreferrer" class="doc-link">YouTube ↗</a></td>
+            </tr>
+            <tr>
+              <td>Profile &amp; Travel Photos</td>
+              <td>Original personal portrait and travel photographs by Marcuz Mari D. Canuto (optimized as self-contained SVG image assets)</td>
+              <td><a href="index.html#travels" class="doc-link">View in Gallery →</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- AI Assistance Documentation (Rubric #12) -->
+    <section id="ai-assistance" class="content-card">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Transparency &amp; Attribution</span>
+          <h2>AI Assistance in Code Generation</h2>
+        </div>
+        <p class="section-lead-meta">Rubric Requirement #12</p>
+      </div>
+
+      <p class="lead-text">AI assistance was used during development to help structure the responsive Flexbox/Grid layout, integrate the YouTube IFrame API vinyl player and blurred looping background video, convert the picture gallery and guestbook survey into Vue.js 3 components, and verify W3C HTML5/CSS3 standards.</p>
+
+      <dl class="profile-grid">
+        <div class="profile-item">
+          <dt>AI Assistant Used</dt>
+          <dd>Google Antigravity (AI Coding Assistant)</dd>
+        </div>
+        <div class="profile-item">
+          <dt>Repository Commit History</dt>
+          <dd><a href="https://github.com/mdcanuto/webprog-CF251-html-lessons/commits/main" target="_blank" rel="noopener noreferrer" class="doc-link">View GitHub Commit Log ↗</a></dd>
+        </div>
+        <div class="profile-item profile-item-wide">
+          <dt>Summary of AI Queries &amp; Responses</dt>
+          <dd>
+            <strong>Query 1:</strong> Redesign the personal web page with a wider layout, personal photo beside the top title, blurred muted looping YouTube background video, 5-track vinyl music player with Next/Back controls, and a widened Memories from Travels gallery.<br>
+            <strong>Query 2:</strong> Audit the site against the WebProg CF251 rubric, add Vue.js 3 components for the picture gallery and guestbook/survey form, create <code>resources.html</code> linked from <code>index.html</code>, and fix HTML/CSS validation issues.<br>
+            <strong>AI Transcript / Reference Link:</strong> <a href="https://github.com/mdcanuto/webprog-CF251-html-lessons/blob/main/introduction/resources.html" target="_blank" rel="noopener noreferrer" class="doc-link">Documented in GitHub Repository ↗</a>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Marcuz Mari D. Canuto • Personal Web Page • WebProg CF251</p>
+    <p class="footer-links">
+      <a href="index.html" class="footer-link">← Return to Personal Profile</a>
+      <span aria-hidden="true">•</span>
+      <a href="#web-resources" class="footer-link">Back to Top</a>
+    </p>
+  </footer>
+
+  <script>
+    const BG_VIDEO_ID = "x_RYZsOfpKY";
+    let bgPlayer = null;
+    let bgReady = false;
+
+    window.onYouTubeIframeAPIReady = function () {
+      const originObj = window.location.protocol.indexOf("http") === 0
+        ? { origin: window.location.origin }
+        : {};
+
+      bgPlayer = new YT.Player("bg-yt-player", {
+        height: "1080",
+        width: "1920",
+        videoId: BG_VIDEO_ID,
+        playerVars: Object.assign({
+          autoplay: 1,
+          mute: 1,
+          loop: 1,
+          playlist: BG_VIDEO_ID,
+          controls: 0,
+          disablekb: 1,
+          fs: 0,
+          modestbranding: 1,
+          iv_load_policy: 3,
+          rel: 0,
+          playsinline: 1
+        }, originObj),
+        events: {
+          onReady: function (event) {
+            bgReady = true;
+            event.target.mute();
+            event.target.playVideo();
+          },
+          onStateChange: function (event) {
+            if (event.data === YT.PlayerState.ENDED) {
+              event.target.mute();
+              event.target.seekTo(0);
+              event.target.playVideo();
+            }
+          }
+        }
+      });
+    };
+
+    document.addEventListener("click", function () {
+      if (bgPlayer && bgReady) {
+        bgPlayer.mute();
+        if (bgPlayer.getPlayerState && bgPlayer.getPlayerState() !== YT.PlayerState.PLAYING) {
+          bgPlayer.playVideo();
+        }
+      }
+    }, { once: true });
+
+    const ytTag = document.createElement("script");
+    ytTag.src = "https://www.youtube.com/iframe_api";
+    document.head.appendChild(ytTag);
+  </script>
+
+</body>
+</html>
